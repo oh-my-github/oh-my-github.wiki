@@ -1,6 +1,6 @@
 Windows Installtion Guide
 
-* Visual Studio required
+* Install [Visual Studio](https://www.visualstudio.com/) first
 * Install [nvm-windows](https://github.com/coreybutler/nvm-windows)
 
 Related issues
